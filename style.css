@@ -1,0 +1,102 @@
+body{
+    box-sizing: border-box;
+    background-color: blanchedalmond;
+    margin: 0;
+    font-size: 22px;
+}
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.header{
+    background-color: rgba(247, 156, 37, 0.786);
+   
+}
+.header-container{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-list{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.logo{
+    width: 120px;
+}
+.header-link{
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    margin-left: 50px;
+}
+.header-link:hover,
+.header-link:focus{
+    color: blanchedalmond;
+}
+.hero-img{
+    width: 120px;
+}
+.hero-container{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+.hero-img{
+    width: 550px;
+}
+.hero-title{
+    font-size: 48px;
+    color: rgb(138, 35, 35);
+}
+.dough{
+    background-color: rgba(247, 156, 37, 0.786);
+}
+.dough-title{
+    font-size: 48px;
+    color: rgb(138, 35, 35);
+}
+.dough-img{
+    width: 550px;
+}
+
+.dough-container{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+.footer-img{
+    display: block;
+    width: 40px;
+}                                                                                                                               
+.footer{
+    background-color: rgba(247, 156, 37, 0.786); 
+    padding: 10px 0;  
+    color: #fff;                                                                                                                                                                                                                  
+}                                                                                                                                                                                                                                                                                   
+.footer-container{                                                                                                                                                                                                                                                                                                      
+    display: flex;
+    justify-content: center;
+    align-items: center                                                                                                                 ;
+}        
+.filling-img{
+    display: block;
+    width: 550px;
+}          
+.filling-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
